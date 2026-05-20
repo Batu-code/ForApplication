@@ -1,0 +1,1 @@
+print("ben batuş miraba")

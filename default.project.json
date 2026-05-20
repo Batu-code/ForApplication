@@ -1,0 +1,19 @@
+{
+  "name": "hitSystem",
+  "tree": {
+    "$className": "DataModel",
+
+    "ServerScriptService": {
+      "$path": "ServerScriptService"
+    },
+
+    "StarterPlayer": {
+      "StarterCharacterScripts": {
+        "$path": "StarterCharacterScripts"
+      },
+      "StarterPlayerScripts": {
+        "$path": "StarterPlayerScripts"
+      }
+    }
+  }
+}
